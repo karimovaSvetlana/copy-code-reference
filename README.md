@@ -1,6 +1,3 @@
-cd ~/Developer/copy-code-reference
-
-cat > README.md <<'EOF'
 # Copy Code With Reference
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -82,4 +79,3 @@ MIT
 Lana
 
 [LinkedIn](https://www.linkedin.com/in/sikarimova/)
-EOF
