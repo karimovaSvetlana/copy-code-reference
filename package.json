@@ -1,6 +1,6 @@
 {
   "name": "copy-code-with-reference",
-  "displayName": "Copy Code Reference",
+  "displayName": "Copy Code With Reference",
   "description": "Copy code with relative file paths and line numbers. Designed for developers and AI-assisted coding workflows.",
   "publisher": "lana-dev",
   "version": "1.0.0",
