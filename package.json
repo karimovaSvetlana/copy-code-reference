@@ -1,0 +1,66 @@
+{
+  "name": "copy-code-reference",
+  "displayName": "Copy Code Reference",
+  "description": "Copy code with relative file paths and line numbers. Designed for developers and AI-assisted coding workflows.",
+  "publisher": "lana-dev",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Lana",
+    "url": "https://www.linkedin.com/in/sikarimova/"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "copy",
+    "code reference",
+    "clipboard",
+    "line numbers",
+    "developer productivity",
+    "AI",
+    "LLM",
+    "remote ssh"
+  ],
+  "icon": "icon.png",
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "activationEvents": [
+    "onCommand:codeRef.copy"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeRef.copy",
+        "title": "Copy Code Reference"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "codeRef.copy",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "codeRef.copy",
+          "group": "navigation@100"
+        }
+      ]
+    }
+  },
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/karimovaSvetlana/copy-code-reference.git"
+  },
+  "bugs": {
+    "url": "https://github.com/karimovaSvetlana/copy-code-reference/issues"
+  },
+  "homepage": "https://github.com/karimovaSvetlana/copy-code-reference#readme"
+}

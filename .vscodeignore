@@ -1,0 +1,12 @@
+.git/**
+.github/**
+.gitignore
+.vscode/**
+.vscodeignore
+node_modules/**
+dist/**
+**/*.vsix
+**/.DS_Store
+**/*.log
+.env
+.env.*

@@ -1,0 +1,19 @@
+# Build artifacts
+dist/
+*.vsix
+
+# Dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
