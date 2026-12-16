@@ -1,8 +1,8 @@
 # Copy Code With Reference
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/lana-dev.copy-code-with-reference)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/lana-dev.copy-code-with-reference)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
+[![Marketplace](https://img.shields.io/badge/Marketplace-VS_Code-007ACC?logo=visualstudiocode)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
+[![Version](https://img.shields.io/badge/version-1.0.0-green)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
 
 A lightweight VS Code extension that copies code together
 with its file path and line numbers.
