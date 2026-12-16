@@ -27,7 +27,9 @@
   ],
   "icon": "icon.png",
   "main": "./extension.js",
-  "extensionKind": ["ui"],
+  "extensionKind": [
+    "ui"
+  ],
   "activationEvents": [
     "onCommand:codeRef.copy"
   ],
@@ -55,7 +57,7 @@
       ]
     }
   },
-    "repository": {
+  "repository": {
     "type": "git",
     "url": "https://github.com/karimovaSvetlana/copy-code-reference.git"
   },

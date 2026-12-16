@@ -1,18 +1,33 @@
-# Copy Code Reference
+cd ~/Developer/copy-code-reference
+
+cat > README.md <<'EOF'
+# Copy Code With Reference
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/lana-dev.copy-code-with-reference)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/lana-dev.copy-code-with-reference)](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference)
 
-A lightweight Visual Studio Code extension that copies code together with its file path and line numbers.
+A lightweight VS Code extension that copies code together
+with its file path and line numbers.
 
-Designed for developers, code reviews, technical discussions, and AI-assisted coding workflows.
+Built for developers, code reviews, technical discussions,
+and AI-assisted coding workflows.
+
+## Installation
+
+Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=lana-dev.copy-code-with-reference).
+
+Or run:
+
+    code --install-extension lana-dev.copy-code-with-reference
 
 ## Features
 
-- Copy code with workspace-relative file paths.
-- Include single line numbers or line ranges.
+- Workspace-relative file paths.
+- Single line numbers and line ranges.
 - Copy selected code or the current line.
-- Access the command through keyboard shortcuts, the Command Palette, or the editor context menu.
-- Support local workspaces and Remote SSH.
+- Keyboard shortcuts and editor context menu.
+- Remote SSH support.
 - No external dependencies.
 - No telemetry or network requests.
 
@@ -20,49 +35,43 @@ Designed for developers, code reviews, technical discussions, and AI-assisted co
 
 Place your cursor on a line or select a code fragment.
 
-Press:
-
 | Platform | Shortcut |
 |----------|----------|
 | macOS | Cmd + Shift + C |
 | Windows | Ctrl + Shift + C |
 | Linux | Ctrl + Shift + C |
 
-Alternatively, open the Command Palette and run `Copy Code Reference`, or select the command from the editor context menu.
+Alternatively, run **Copy Code Reference** from the Command
+Palette or the editor context menu.
 
-If the shortcut conflicts with an existing command, it can be reassigned in VS Code Keyboard Shortcuts.
+If the shortcut conflicts with an existing command,
+reassign it in VS Code Keyboard Shortcuts.
 
 ## Examples
 
-### Single line
+Single line:
 
-```text
-pyproject.toml:45
->>> gm = "src.cli:main"
-```
+    pyproject.toml:45
+    >>> gm = "src.cli:main"
 
-### Multiple lines
+Multiple lines:
 
-```text
-src/cli.py:10-12
->>> def main():
->>>     args = parse_args()
->>>     run(args)
-```
+    src/cli.py:10-12
+    >>> def main():
+    >>>     args = parse_args()
+    >>>     run(args)
 
-## Use cases
+## Use Cases
 
-- Sharing code references with AI coding assistants.
-- Providing context to LLMs.
+- Sharing code context with AI coding assistants.
 - Code reviews and technical discussions.
 - Bug reports and documentation.
-- Working with remote development environments.
+- Remote development workflows.
 
 ## Privacy
 
-The extension processes code locally through the VS Code API and writes the result to the clipboard.
-
-It does not collect, store, or transmit user data.
+The extension uses the VS Code API to copy code references
+to the clipboard. It does not collect or transmit user data.
 
 ## License
 
@@ -73,3 +82,4 @@ MIT
 Lana
 
 [LinkedIn](https://www.linkedin.com/in/sikarimova/)
+EOF
